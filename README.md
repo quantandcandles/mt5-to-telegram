@@ -4,7 +4,9 @@
 
 <br><br>
 
-<a href="https://github.com/quantandcandles/mt5-to-telegram/releases/latest/download/QC_MT5_to_Telegram.mq5"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_THE_FREE_EA-FFB31F?style=for-the-badge&labelColor=FFB31F" alt="Download the free EA" height="46"></a>
+<a href="https://github.com/quantandcandles/mt5-to-telegram/raw/main/QC_MT5_to_Telegram.zip"><img src="https://img.shields.io/badge/⬇_DOWNLOAD_THE_FREE_EA-FFB31F?style=for-the-badge&labelColor=FFB31F" alt="Download the free EA" height="46"></a>
+
+<sub>Want to read the code first? <a href="QC_MT5_to_Telegram.mq5">Open it here</a></sub>
 
 <br>
 
@@ -74,9 +76,9 @@ You should see **"MT5 is connected"** in your channel. That's it, you're done. �
 
 <br>
 
-1. Download the file with the yellow button at the top
+1. Download the zip with the yellow button at the top and unzip it
 2. In MT5, open **File → Open Data Folder**, then `MQL5` → `Experts`
-3. Copy the file there
+3. Copy `QC_MT5_to_Telegram.mq5` there
 4. Double-click it. MetaEditor opens. Press **F7**
 5. Back in MT5, right-click **Expert Advisors** in the Navigator and press **Refresh**
 6. Drag **QC_MT5_to_Telegram** onto a chart

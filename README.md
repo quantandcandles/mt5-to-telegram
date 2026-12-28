@@ -14,7 +14,6 @@
 ![Platform](https://img.shields.io/badge/platform-MetaTrader_5-0A5FA8?style=flat-square)
 ![Language](https://img.shields.io/badge/language-MQL5-111827?style=flat-square)
 ![Setup](https://img.shields.io/badge/setup-about_5_minutes-FFB31F?style=flat-square)
-![Trades](https://img.shields.io/badge/places_trades-never-F2463B?style=flat-square)
 
 [![YouTube](https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@quantandcandles)
 [![Telegram](https://img.shields.io/badge/Telegram-Free%20Bots-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/quantandcandles)
@@ -32,7 +31,7 @@ A trade opens or closes in your MT5, and your phone buzzes. This is how the mess
 
 <img src="assets/messages.png" alt="Example messages: one when a trade opens, one when it closes" width="100%">
 
-| | |
+| Feature | What it means |
 |---|---|
 | 🟢 **Trade opens** | buy or sell, symbol, entry, stop loss, take profit |
 | 🔴 **Trade closes** | symbol and close price, profit only if you switch it on |

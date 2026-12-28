@@ -137,7 +137,7 @@ Send me your rules, your market and your platform, and I turn it into a bot that
 
 ### Did it help you? Give it a ⭐
 
-**More free bots:** [NFP Gold News Bot](https://github.com/quantandcandles/nfp-gold-news-bot) · [Prop Firm Guard](https://github.com/quantandcandles/prop-firm-guard) · [Gold Scalping Bot](https://github.com/quantandcandles/gold-scalping-bot) · [TradingView to MT5](https://github.com/quantandcandles/tradingview-to-mt5-ai-template)
+**More free bots:** [NFP Gold News Bot](https://github.com/quantandcandles/nfp-gold-news-bot) · [TradingView to MT5](https://github.com/quantandcandles/tradingview-to-mt5-ai-template) · [all of them on Telegram](https://t.me/quantandcandles)
 
 Trading is risky. This is a tool, not financial advice. Test on a demo account first.
 
